@@ -1,0 +1,5 @@
+flask
+groq
+pypdf 
+python-docx
+python-dotenv
